@@ -1,0 +1,6 @@
+Dr. Laura Miles|321 Health Dr|Portland|OR|97201|200000001
+Dr. James Lee|654 Wellness Ave|Seattle|WA|98101|200000002
+Dr. Maria Ruiz|987 Fitness Blvd|San Diego|CA|92103|200000003
+Dr. Henry Zhao|303 Care St|Denver|CO|80205|200000004
+Dr. Nina Patel|404 Therapy Ln|Austin|TX|73301|200000005
+Dr. Vanostren|333 Idontknow Lane|Bluffington|CO|27277|666666666

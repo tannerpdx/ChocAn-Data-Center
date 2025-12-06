@@ -1,0 +1,6 @@
+Alice Johnson|123 Cocoa Rd|Portland|OR|97201|100000001
+Bob Smith|456 Chocolate Ave|Seattle|WA|98101|100000002
+Cathy Brown|789 Mocha Blvd|San Diego|CA|92103|100000003
+David Green|101 Sweet St|Denver|CO|80205|100000004
+Eva White|202 Sugar Ln|Austin|TX|73301|100000005
+Charles Barkely|333 NoWhere Lane|Bluffington|CA|34343|444444444
